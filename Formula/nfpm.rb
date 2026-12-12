@@ -5,13 +5,13 @@
 class Nfpm < Formula
   desc "nFPM is Not FPM - a simple deb, rpm, apk, ipk, and arch linux packager written in Go."
   homepage "https://nfpm.goreleaser.com"
-  version "2.49.1"
+  version "2.49.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_x86_64.tar.gz"
-      sha256 "d5ebf60dbdd3a8b1687ce45dc9d7bafe0c8880952d2e8e9a1037adb2772bb46d"
+      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Darwin_x86_64.tar.gz"
+      sha256 "9d1da4552d61985a234904fb09323b0df334392e439f5957e3bff85408e71d1e"
 
       define_method(:install) do
         bin.install "nfpm"
@@ -22,8 +22,8 @@ class Nfpm < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Darwin_arm64.tar.gz"
-      sha256 "107bf5a9119961be59ead1c4819a60b138dad096263fa40adfe46a03c20aa27a"
+      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Darwin_arm64.tar.gz"
+      sha256 "fefbb37d38ab236eb467d01ae231354e87bdeca49556fab0a3799d75de1900c5"
 
       define_method(:install) do
         bin.install "nfpm"
@@ -37,8 +37,8 @@ class Nfpm < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_x86_64.tar.gz"
-      sha256 "381db5efc5b65219f14b91aae0493577191ac399d1108abd5d1387a6ff900dd6"
+      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_x86_64.tar.gz"
+      sha256 "494554fc9105c0bcea5c5e8e6cb9b4ac155ff5b22f27501c9e9e8d8803ca1c15"
       define_method(:install) do
         bin.install "nfpm"
         bash_completion.install "completions/nfpm.bash" => "nfpm"
@@ -48,8 +48,8 @@ class Nfpm < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.1/nfpm_2.49.1_Linux_arm64.tar.gz"
-      sha256 "c28f963b7fca909f4cd26d2b3b0103bd091dcf528850e82bda9beb6ffd610a6d"
+      url "https://github.com/goreleaser/nfpm/releases/download/v2.49.2/nfpm_2.49.2_Linux_arm64.tar.gz"
+      sha256 "c8fbda66464c76d0dff238ac6edbca5d818c14b333a10611f7dd9a492b7cefde"
       define_method(:install) do
         bin.install "nfpm"
         bash_completion.install "completions/nfpm.bash" => "nfpm"
